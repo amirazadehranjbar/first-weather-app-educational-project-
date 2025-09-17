@@ -1,12 +1,53 @@
-# React + Vite
+# Weather App (Learning Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚧 **Status:** Work in Progress  
+This project is **not completed yet** and is created only for **educational purposes**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📖 About
+A simple weather application built with:
+- React + Redux Toolkit
+- Axios for API requests
+- [Open-Meteo API](https://open-meteo.com/) for weather data
 
-## Expanding the ESLint configuration
+The app fetches current weather data (temperature, wind speed, weather code, etc.) for a given location.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚠️ Disclaimer
+This is an **educational project** and not meant for production use.  
+APIs, code structure, and features may change or be incomplete.
+
+---
+
+## 🛠️ Tech Stack
+- React
+- Redux Toolkit
+- Axios
+- Vite (if you’re using it)
+
+---
+
+## 🚀 How to Run
+Clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+npm install
+npm run dev
+```
+
+---
+
+## 📌 TODO (Future Improvements)
+- [ ] Better error handling
+- [ ] Add UI for custom city search
+- [ ] Improve styling with Tailwind or CSS Modules
+- [ ] Deploy preview on Vercel/Netlify
+
+---
+
+## 📝 License
+This project is licensed under the **MIT License**.
