@@ -4,16 +4,22 @@ import axios from "axios";
 export const getWeather = createAsyncThunk(
     "weather/getWeather",
     async (
-        {lat = 52.54, lon = 13.41, current_weather = true, timezone = "Europe/Berlin"} = {},
+        {locationName="Tehran", current_weather = true} = {},
         thunkAPI
     ) => {
         try {
+
+            const locationData = await axios.get(`https://geocoding-api.open-meteo.com/v1/search?name=${locationName}&count=1`);
+
+
+
+
             const res = await axios.get("https://api.open-meteo.com/v1/forecast", {
                 params: {
-                    latitude: lat,
-                    longitude: lon,
+                    latitude: locationData.data.results[0].latitude,
+                    longitude: locationData.data.results[0].longitude,
                     current_weather: current_weather,
-                    timezone: timezone
+                    timezone:locationData.data.results[0].timezone,
                 }
             });
 

@@ -41,8 +41,8 @@ const App = () => {
                 </div>
 
                 <div className="temp">
-                    {isLoading ? <div>loading...</div>
-                        : isErorr ? <div>error</div>
+                    {isLoading ? <div>loading...</div> 
+                        : isErorr ? <div>error</div> 
                         : <div>{data.temperature} <span>°C</span></div>}
                 </div>
 
